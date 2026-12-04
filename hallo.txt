@@ -1,4 +1,4 @@
-Hallo Git
+Hallo Git, shön dich zu sehen !
 Das ist meine erste Anderung
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feuture-Branch.
