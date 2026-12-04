@@ -1,4 +1,4 @@
-Hallo Git
+Hallo Git! Heute lerne ich Merge-Koflikte.
 Das ist meine erste Anderung
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feuture-Branch.
