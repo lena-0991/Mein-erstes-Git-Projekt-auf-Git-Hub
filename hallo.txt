@@ -1,6 +1,5 @@
 
-Hallo Git! Heute lerne ich Merge-Koflikte.
-Hallo Git, shön dich zu sehen !
-Das ist meine erste Anderung
+Hallo Git, schön dich zu sehen! Heute lerne ich Merge-Koflikte.
+Das ist meine erste Änderung auf GitHub!
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feuture-Branch.
