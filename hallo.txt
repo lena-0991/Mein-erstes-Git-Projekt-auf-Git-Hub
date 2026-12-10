@@ -1,4 +1,3 @@
-
 Hallo Git, schön dich zu sehen! Heute lerne ich Merge-Koflikte.
 Das ist meine erste Änderung auf GitHub!
 Wichtige Änderung in main.
