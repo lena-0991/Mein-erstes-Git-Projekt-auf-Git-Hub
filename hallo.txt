@@ -2,3 +2,4 @@ Hallo Git, schön dich zu sehen! Heute lerne ich Merge-Koflikte.
 Diese Zeile habe ich auf meinem Computer geändert.
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feuture-Branch.
+Kontakt: Max Mustermann
