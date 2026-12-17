@@ -13,3 +13,4 @@ Untracked heiSt: Git kennt die Datei noch nicht
 - Push: Zu GitHub hochladen
 - Pull: Von GitHub herunterladen
 Meine erste Änderung
+VS Code zeigt mir Git direkt im Editor.
