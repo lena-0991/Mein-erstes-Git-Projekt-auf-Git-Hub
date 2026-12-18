@@ -1,14 +1,8 @@
 stages:
   - validate
-  - test
-  - deploy
-
-variables:
-  # PHP Version
-  PHP_VERSION: "8.2"
 
   php-syntax:
       stage: validate
       image: php:8.2-cli
       script:
-          - php - index.php
+          - php -l index.php
