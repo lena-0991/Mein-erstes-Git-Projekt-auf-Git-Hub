@@ -1,2 +1,5 @@
 stages:[validate]
-php-syntax: {stage: validate, image: php:8.2-cli, script: php -l"  - php -l index.php}
+php-syntax:
+stage: validate
+ image: php:8.2-cli
+ script: php -l"  - php -l index.php
