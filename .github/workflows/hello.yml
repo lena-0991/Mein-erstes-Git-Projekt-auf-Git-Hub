@@ -1,5 +1,5 @@
 name: Hallo Pipeline
-on: push
+on: [push, workflow_dispatch]
 jobs:
   hallo:
     runs-on: ubuntu-latest
@@ -9,4 +9,9 @@ jobs:
       - name: Dateien anzeigen
         run: ls
       - name: Gruss ausgeben
-        run: echo "Mein erster Workflow läuft!"
+
+       pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Datum anzeigen
+        run: date
