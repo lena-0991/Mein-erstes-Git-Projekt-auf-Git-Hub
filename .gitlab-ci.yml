@@ -1,0 +1,9 @@
+stages:
+  - test
+
+my_first_test:
+  stage: test
+  image: alpine:latest
+  script: 
+    - echo "Pipeline works"
+    - ls -la
