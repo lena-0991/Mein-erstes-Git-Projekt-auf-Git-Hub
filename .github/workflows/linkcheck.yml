@@ -6,7 +6,6 @@ jobs:
     steps:
       - name: Projekt herunterladen
         uses: actions/checkout@v4
-      - name: Links pruefen
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v.2.9.0
         with:
           args: --verbose --no-progress lesetipps.md
